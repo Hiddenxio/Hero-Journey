@@ -6,7 +6,7 @@
 
 ## 🔥 O chamado
 
-Comecei a programar **do absoluto zero**, seguindo o curso **Borderless Coding** e cursos de apoio, com uma meta clara: me tornar um **desenvolvedor de nível global**. Em paralelo, estudo inglês — porque o vocabulário real da área é em inglês.
+Comecei a programar **do absoluto zero**, seguindo o curso **Borderless Coding** e cursos de apoio, com uma meta clara: me tornar um **desenvolvedor de nível global**.
 
 Este repositório é a prova do caminho. Não é um portfólio de projetos prontos: é a trilha, com os passos tortos incluídos.
 
