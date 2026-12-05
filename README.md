@@ -1,6 +1,6 @@
 # 🗺️ A Jornada do Herói — do zero a dev
 
-> Registro público da minha evolução como programador: cada aula anotada, cada exercício resolvido, cada erro que me ensinou alguma coisa.
+> Registro público da minha evolução como programador: os problemas que resolvi em cada etapa, do primeiro `print` às estruturas de dados.
 
 ---
 
@@ -16,10 +16,10 @@ Este repositório é a prova do caminho. Não é um portfólio de projetos pront
 
 | Etapa | Pasta | O que tem lá |
 |---|---|---|
-| 🧠 Lógica de Programação | [`01-logica-python`](01-logica-python/) | Fundamentos de lógica, exercícios e projetos em Python |
-| ⚙️ Linguagem C | [`02-linguagem-c`](02-linguagem-c/) | Notas das aulas e exercícios em C (um por pasta) |
-| 🧱 Estrutura de Dados em C | [`03-estrutura-de-dados`](03-estrutura-de-dados/) | Notas das aulas e exercícios práticos |
-| 🏋️ Exercícios do Core | [`exercicios-do-core`](exercicios-do-core/) | Checklist da lista de algoritmos e testes |
+| 🧠 Lógica de Programação | [`01-logica-python`](01-logica-python/) | Exercícios e projetos em Python |
+| ⚙️ Linguagem C | [`02-linguagem-c`](02-linguagem-c/) | Exercícios em C, um por pasta |
+| 🧱 Estrutura de Dados em C | [`03-estrutura-de-dados`](03-estrutura-de-dados/) | Exercícios práticos com `.h`/`.c` |
+| 🏋️ Exercícios do Core | [`exercicios-do-core`](exercicios-do-core/) | Lista de algoritmos com as minhas soluções |
 
 ```mermaid
 flowchart LR
@@ -30,11 +30,11 @@ flowchart LR
 
 ---
 
-## 🛤️ A trilha
+## 🛤️ O que pratiquei em cada etapa
 
-1. **Lógica de Programação (Python)** — entrada, processamento e saída; condições, laços; primeiros projetos analisados pelo Método 5Qs.
-2. **Linguagem C** — tipos, operadores, condicionais, laços, funções, vetores, matrizes e `struct`.
-3. **Estrutura de Dados em C** — listas, pilhas, filas e afins, implementadas à mão com `.h`/`.c`.
+1. **Lógica de Programação (Python)** — entrada, processamento e saída, condições e laços; primeiros projetos analisados pelo Método 5Qs.
+2. **Linguagem C** — operadores, condicionais, laços, funções, vetores, matrizes e `struct`.
+3. **Estrutura de Dados em C** — `struct` com vetores (agenda de contatos) e fila de prioridade com heap binária, separando `.h` e `.c`.
 
 ---
 
@@ -54,9 +54,6 @@ gcc -g -Wall main.c -o main.exe
 # Python
 python arquivo.py
 ```
-
-> [!NOTE]
-> As notas foram escritas no [Obsidian](https://obsidian.md). Links no formato `[[Nome da nota]]` funcionam dentro do Obsidian; no GitHub aparecem como texto.
 
 ---
 
