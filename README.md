@@ -16,7 +16,6 @@ Este repositório é a prova do caminho. Não é um portfólio de projetos pront
 
 | Etapa | Pasta | O que tem lá |
 |---|---|---|
-| 🇺🇸 Inglês | [`00-ingles`](00-ingles/) | Anotações das aulas de inglês |
 | 🧠 Lógica de Programação | [`01-logica-python`](01-logica-python/) | Fundamentos de lógica, exercícios e projetos em Python |
 | ⚙️ Linguagem C | [`02-linguagem-c`](02-linguagem-c/) | Notas das aulas e exercícios em C (um por pasta) |
 | 🧱 Estrutura de Dados em C | [`03-estrutura-de-dados`](03-estrutura-de-dados/) | Notas das aulas e exercícios práticos |
@@ -27,7 +26,6 @@ flowchart LR
     A[Lógica<br/>Python] --> B[Linguagem C]
     B --> C[Estrutura de Dados<br/>em C]
     C --> D[...próximas fases]
-    E[Inglês] -.em paralelo.-> B
 ```
 
 ---
