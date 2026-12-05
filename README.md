@@ -25,7 +25,7 @@ flowchart LR
 |---|---|---|---|
 | 🧠 [Lógica de Programação](01-logica-python/) | Introdução à lógica | 6 exercícios + 3 projetos em Python | ✅ Concluída |
 | ⚙️ [Linguagem C](02-linguagem-c/) | 20 aulas em 9 módulos | 16 exercícios | ✅ Concluída |
-| 🧱 [Estrutura de Dados em C](03-estrutura-de-dados/) | 88 aulas em 14 módulos | 2 exercícios (mais a caminho) | 🏋️ Em prática |
+| 🧱 [Estrutura de Dados em C](03-estrutura-de-dados/) | 88 aulas em 14 módulos | 2 de 6 exercícios feitos | 🏋️ Em prática |
 | 🏋️ [Exercícios do Core](exercicios-do-core/) | — | Lista de algoritmos com as minhas soluções | 🔄 Em andamento |
 
 Dentro de cada etapa, o README tem um **mapa que liga cada módulo às aulas e aos exercícios** em que pratiquei aquele conteúdo.

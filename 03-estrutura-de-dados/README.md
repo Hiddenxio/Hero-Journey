@@ -25,12 +25,14 @@
 
 ## 🏋️ Exercícios
 
-| Exercício | Módulo praticado | O que faz |
-|---|---|---|
-| [01-agenda-de-contatos](exercicios/01-agenda-de-contatos/) | `struct` + vetor, busca | Cadastra e busca contatos |
-| [02-heap-binaria](exercicios/02-heap-binaria/) | 14 · Fila de prioridade | Fila de prioridade com heap binária (`.h` + `.c`) |
-
-Os próximos exercícios da lista (cadastro de produtos, cadastro de funcionários, fila dinâmica e pilha dinâmica) entram aqui conforme eu for resolvendo.
+| Exercício | Módulo praticado | O que faz | Status |
+|---|---|---|---|
+| [01-agenda-de-contatos](exercicios/01-agenda-de-contatos/) | `struct` + vetor, busca | Cadastra e busca contatos | ✅ Feito |
+| [02-heap-binaria](exercicios/02-heap-binaria/) | 14 · Fila de prioridade | Fila de prioridade com heap binária (`.h` + `.c`) | ✅ Feito |
+| [03-cadastro-de-produtos](exercicios/03-cadastro-de-produtos/) | 10 · Ordenação | Cadastra produtos e ordena pelo nome | ⏳ A fazer |
+| [04-cadastro-de-funcionarios](exercicios/04-cadastro-de-funcionarios/) | `struct` + vetor, busca | Cadastra funcionários e filtra por idade, sexo e salário | ⏳ A fazer |
+| [05-fila-dinamica](exercicios/05-fila-dinamica/) | 07 · Filas | Fila (FIFO) com lista encadeada | ⏳ A fazer |
+| [06-pilha-dinamica](exercicios/06-pilha-dinamica/) | 08 · Pilhas | Pilha (LIFO) com lista encadeada | ⏳ A fazer |
 
 ## ▶️ Como rodar
 
