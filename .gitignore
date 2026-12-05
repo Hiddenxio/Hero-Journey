@@ -1,0 +1,10 @@
+# Binários compilados (gerados a partir dos .c — não versionar)
+*.exe
+*.o
+*.out
+
+# Configs de editor / sistema
+.obsidian/
+.vscode/
+.DS_Store
+Thumbs.db
