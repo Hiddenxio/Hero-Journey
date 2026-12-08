@@ -25,13 +25,13 @@ void cadastrarProduto() {
 
     printf("Digite o codigo do produto: ");
     scanf("%d", &produtos[totalProdutos].codigo);
-    getchar();
+    fflush(stdin);
     printf("Digite o nome do produto: ");
-    scanf("%s", produtos[totalProdutos].nome);
-    getchar();
+    scanf("%49[^\n]", produtos[totalProdutos].nome);
+    fflush(stdin);
     printf("Digite o preco do produto: ");
     scanf("%f", &produtos[totalProdutos].preco);
-    getchar();
+    fflush(stdin);
     totalProdutos++;
     printf("Produto cadastrado com sucesso.\n");
 }
@@ -53,7 +53,7 @@ void buscarProduto() {
     int codigo;
     printf("Digite o codigo do produto ou o nome do produto: ");
     scanf("%d || %s", &codigo, &nome);
-    getchar();
+    fflush(stdin);
     for (int i = 0; i < totalProdutos; i++) {
         if (strcmp(produtos[i].nome, nome) == 0) {
             printf("Produto encontrado: %s, Preco: %.2f\n", produtos[i].nome, produtos[i].preco);
