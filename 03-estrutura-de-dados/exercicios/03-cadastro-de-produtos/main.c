@@ -1,9 +1,7 @@
-
-
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-#include "CadProducts.c"
+#include "CadProducts.h"
 
 int main() {
     int option;
@@ -13,10 +11,12 @@ int main() {
         printf("3. Buscar Produto\n");
         printf("4. Sair\n");
         scanf("%d", & option);
+        fflush(stdin);
 
         while (option < 1 || option > 4) {
             printf("Opcao invalida. Digite novamente: ");
             scanf("%d", & option);
+            fflush(stdin);
         }
         switch (option) {
             case 1:
@@ -33,12 +33,9 @@ int main() {
                 break;
         }
     } while (option != 4);
-    printf("Saindo...\n");
+
 
     system("pause");
     
     return 0;
 }   
-
-
-

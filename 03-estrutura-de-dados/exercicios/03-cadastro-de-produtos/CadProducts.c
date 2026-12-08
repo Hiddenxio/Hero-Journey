@@ -4,6 +4,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include "CadProducts.h"
 
 #define MAX_PRODUTOS 100
 
@@ -17,6 +18,13 @@ Produto produtos[MAX_PRODUTOS];
 
 int totalProdutos = 0;
 
+
+void limparBuffer(void) {
+    int c;
+    while ((c = getchar()) != '\n' && c != EOF) {
+    }
+}
+
 void cadastrarProduto() {
     if (totalProdutos >= MAX_PRODUTOS) {
         printf("Limite de produtos atingido.\n");
@@ -25,13 +33,16 @@ void cadastrarProduto() {
 
     printf("Digite o codigo do produto: ");
     scanf("%d", &produtos[totalProdutos].codigo);
-    fflush(stdin);
+    limparBuffer();
+
     printf("Digite o nome do produto: ");
     scanf("%49[^\n]", produtos[totalProdutos].nome);
-    fflush(stdin);
+    limparBuffer();
+
     printf("Digite o preco do produto: ");
     scanf("%f", &produtos[totalProdutos].preco);
-    fflush(stdin);
+    limparBuffer();
+
     totalProdutos++;
     printf("Produto cadastrado com sucesso.\n");
 }
@@ -61,7 +72,7 @@ void buscarProduto() {
 
     printf("Digite o nome do produto ou o codigo do produto: ");
     scanf("%49[^\n]", nome);
-    fflush(stdin);
+    limparBuffer();
 
     for (i = 0; nome[i] != '\0'; i++) {
         if (nome[i] < '0' || nome[i] > '9') {
@@ -86,8 +97,7 @@ void buscarProduto() {
 
 void sair() {
     printf("Saindo...\n");
-    exit(0);
-}
+ }
 
 
 
