@@ -3,7 +3,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-#include "CadProducts.h"
+#include "CadProducts.c"
 
 int main() {
     int option;
@@ -12,8 +12,12 @@ int main() {
         printf("2. Listar Produtos\n");
         printf("3. Buscar Produto\n");
         printf("4. Sair\n");
-        scanf("%d", & option);}
+        scanf("%d", & option);
 
+        while (option < 1 || option > 4) {
+            printf("Opcao invalida. Digite novamente: ");
+            scanf("%d", & option);
+        }
         switch (option) {
             case 1:
                 cadastrarProduto();
@@ -22,10 +26,17 @@ int main() {
                 listarProdutos();
                 break;
             case 3:
-                printf("Saindo...\n");
+                buscarProduto();
+                break;
+            case 4:
+                sair();
                 break;
         }
-    } while (option != 3);
+    } while (option != 4);
+    printf("Saindo...\n");
+
+    system("pause");
+    
     return 0;
 }   
 
