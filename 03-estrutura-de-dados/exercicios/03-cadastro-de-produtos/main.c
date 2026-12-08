@@ -11,12 +11,12 @@ int main() {
         printf("3. Buscar Produto\n");
         printf("4. Sair\n");
         scanf("%d", & option);
-        fflush(stdin);
+        limparBuffer();
 
         while (option < 1 || option > 4) {
             printf("Opcao invalida. Digite novamente: ");
             scanf("%d", & option);
-            fflush(stdin);
+            limparBuffer();
         }
         switch (option) {
             case 1:
