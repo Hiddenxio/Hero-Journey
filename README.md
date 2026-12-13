@@ -27,6 +27,7 @@ flowchart LR
 | ⚙️ [Linguagem C](02-linguagem-c/) | 20 aulas em 9 módulos | 16 exercícios | ✅ Concluída |
 | 🧱 [Estrutura de Dados em C](03-estrutura-de-dados/) | 88 aulas em 14 módulos | 2 de 6 exercícios feitos | 🏋️ Em prática |
 | 🏋️ [Exercícios do Core](exercicios-do-core/) | — | Lista de algoritmos com as minhas soluções | 🔄 Em andamento |
+| 🎓 [CS50x — Harvard](cs50x-harvard/) | Week 1: C | Problem Set 1: 3 de 3 entregues | 🔄 Em andamento |
 
 Dentro de cada etapa, o README tem um **mapa que liga cada módulo às aulas e aos exercícios** em que pratiquei aquele conteúdo.
 
@@ -44,6 +45,8 @@ Dentro de cada etapa, o README tem um **mapa que liga cada módulo às aulas e a
 03-estrutura-de-dados/
 ├── aulas/          → um módulo por pasta (01-tipo-abstrato-de-dados, ..., 14-fila-de-prioridade)
 └── exercicios/
+cs50x-harvard/
+└── week-1/         → um README por desafio, com o raciocínio (o código fica privado)
 ```
 
 ---
